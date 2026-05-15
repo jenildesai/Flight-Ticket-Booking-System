@@ -1,0 +1,35 @@
+.boarding-pass{
+  max-width:640px;margin:0 auto;
+  background:#fff;border-radius:20px;
+  box-shadow:0 8px 40px rgba(0,0,0,.12);
+  overflow:hidden;
+}
+.bp-header{background:var(--hero-grad);padding:28px 32px;color:#fff;display:flex;justify-content:space-between;align-items:center;}
+.bp-header h2{font-size:20px;font-weight:700;}
+.bp-header .bp-airline{font-size:13px;opacity:.8;}
+.bp-body{padding:28px 32px;}
+.bp-route{display:flex;align-items:center;gap:20px;margin-bottom:28px;padding-bottom:24px;border-bottom:2px dashed var(--border);}
+.bp-city{text-align:center;flex:1;}
+.bp-iata{font-size:40px;font-weight:700;color:var(--ink);letter-spacing:-1px;}
+.bp-city-name{font-size:12px;color:var(--muted);margin-top:4px;}
+.bp-mid{text-align:center;color:var(--blue);font-size:22px;}
+.bp-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-bottom:20px;}
+.bp-item label{font-size:10px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;color:var(--subtle);display:block;margin-bottom:4px;}
+.bp-item span{font-size:15px;font-weight:700;color:var(--ink);}
+.bp-footer{background:#f9fafb;padding:20px 32px;display:flex;align-items:center;justify-content:space-between;border-top:2px dashed var(--border);}
+.bp-barcode{font-size:42px;letter-spacing:3px;color:var(--ink);}
+.bp-status{background:#f0fdf4;color:var(--green);border:1px solid #86efac;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:700;}
+.print-btn{background:var(--blue);color:#fff;border:none;padding:10px 22px;border-radius:8px;font-size:13px;font-weight:600;font-family:'Poppins';}
+.print-btn:hover{background:var(--blue-dk);}
+
+@media(max-width:640px){
+  .boarding-pass{margin:0 2px;}
+  .bp-header{flex-direction:column;gap:8px;padding:18px 16px;}
+  .bp-body{padding:18px 16px;}
+  .bp-route{gap:10px;}
+  .bp-iata{font-size:28px;}
+  .bp-grid{grid-template-columns:1fr 1fr!important;}
+  .bp-footer{flex-direction:column;gap:12px;padding:16px;}
+  .g-wrap{padding:0 10px 40px;}
+  .g-grid2{grid-template-columns:1fr!important;}
+}

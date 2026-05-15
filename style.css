@@ -1,0 +1,134 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-image: url('1.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-container {
+  background: rgba(255, 255, 255, 0.4);
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: -2px 2px 5px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 400px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+p {
+  margin: 0.5rem 0 1.5rem;
+  color: #555;
+}
+
+.input-group {
+  display: flex;
+  align-items: center;
+  background: #f1f1f1;
+  border-radius: 5px;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+}
+
+.input-group i {
+  margin: 0 10px;
+  color: #777;
+}
+
+input {
+  width: 100%;
+  padding: 0.8rem;
+  border: none;
+  background: transparent;
+  font-size: 1rem;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 0.8rem;
+  margin: 0.5rem 0;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button a {
+  text-decoration: none;
+  color: white;
+}
+
+button[type="submit"] {
+  background: #007bff;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background: #0056b3;
+}
+
+#googleLogin {
+  background: #db4437;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#googleLogin:hover {
+  background: #c23321;
+}
+
+#googleLogin i {
+  margin-right: 10px;
+  font-size: 1.2rem;
+}
+
+.or-divider {
+  margin: 1rem 0;
+  color: #777;
+  position: relative;
+}
+
+.or-divider::before,
+.or-divider::after {
+  content: '';
+  flex: 1;
+  border-bottom: 1px solid #ccc;
+  margin: auto 10px;
+}
+
+.or-divider::before {
+  margin-right: 10px;
+}
+
+.or-divider::after {
+  margin-left: 10px;
+}
+
+.signup-text {
+  margin-top: 1rem;
+  color: #555;
+}
+
+.signup-text a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.signup-text a:hover {
+  text-decoration: underline;
+}

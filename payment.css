@@ -1,0 +1,18 @@
+.pay-wrap{max-width:500px;margin:-44px auto 40px;padding:0 20px;position:relative;z-index:10;}
+.pay-card{background:#fff;border-radius:20px;padding:32px 28px;box-shadow:0 8px 40px rgba(0,0,0,.12);}
+.amount-box{background:var(--hero-grad);border-radius:14px;padding:18px 22px;color:#fff;text-align:center;margin-bottom:22px;}
+.amount-box .amt-label{font-size:12px;opacity:.8;margin-bottom:4px;}
+.amount-box .amt-value{font-size:36px;font-weight:700;}
+.card-icons{display:flex;gap:8px;margin-bottom:18px;}
+.card-icon{background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:4px 10px;font-size:12px;font-weight:700;color:var(--muted);}
+.success-box{text-align:center;padding:30px;}
+.success-icon{font-size:64px;margin-bottom:16px;}
+.success-box h3{font-size:22px;font-weight:700;color:var(--green);margin-bottom:8px;}
+.success-box p{color:var(--muted);font-size:14px;margin-bottom:20px;}
+
+@media(max-width:640px){
+  .pay-wrap{margin:-30px auto 20px;padding:0 12px;}
+  .pay-card{padding:20px 16px;border-radius:14px;}
+  .g-grid2{grid-template-columns:1fr!important;}
+  .amount-box .amt-value{font-size:28px;}
+}

@@ -1,0 +1,58 @@
+/* HOME SPECIFIC */
+.home-hero{background:var(--hero-grad);padding:70px 20px 90px;text-align:center;color:#fff;}
+.home-hero h1{font-size:42px;font-weight:700;margin-bottom:10px;letter-spacing:-1px;}
+.home-hero p{font-size:16px;opacity:.85;max-width:480px;margin:0 auto 28px;}
+.hero-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+.hero-btn-white{background:#fff;color:var(--blue);border:none;padding:13px 28px;border-radius:10px;font-size:15px;font-weight:700;font-family:'Poppins';transition:all .2s;}
+.hero-btn-white:hover{background:#f0f4ff;}
+.hero-btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.6);padding:13px 28px;border-radius:10px;font-size:15px;font-weight:700;font-family:'Poppins';transition:all .2s;}
+.hero-btn-outline:hover{background:rgba(255,255,255,.1);}
+
+/* Quick search card */
+.quick-card-wrap{max-width:720px;margin:-50px auto 0;padding:0 20px;position:relative;z-index:10;}
+.quick-card{background:#fff;border-radius:20px;padding:28px;box-shadow:0 8px 40px rgba(0,0,0,.14);}
+.quick-card h3{font-size:16px;font-weight:700;margin-bottom:18px;display:flex;align-items:center;gap:6px;}
+.quick-form{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:12px;align-items:end;}
+.quick-form select,.quick-form input{background:var(--bg);border:1.5px solid var(--border);border-radius:10px;padding:11px 14px;font-size:14px;font-family:'Poppins';color:var(--ink);}
+.quick-form select:focus,.quick-form input:focus{outline:none;border-color:var(--blue);}
+
+/* Features */
+.features-section{padding:80px 20px 40px;max-width:960px;margin:0 auto;}
+.section-title{font-size:26px;font-weight:700;text-align:center;margin-bottom:6px;}
+.section-sub{text-align:center;color:var(--muted);font-size:14px;margin-bottom:40px;}
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+.feature-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:24px;text-align:center;box-shadow:0 1px 6px rgba(0,0,0,.06);transition:transform .2s,box-shadow .2s;}
+.feature-card:hover{transform:translateY(-4px);box-shadow:0 8px 24px rgba(37,99,235,.1);}
+.feature-icon{font-size:36px;margin-bottom:12px;}
+.feature-title{font-size:15px;font-weight:700;margin-bottom:6px;}
+.feature-desc{font-size:13px;color:var(--muted);line-height:1.5;}
+
+/* Flights table */
+.flights-section{padding:20px 20px 60px;max-width:960px;margin:0 auto;}
+.flights-section h2{font-size:22px;font-weight:700;margin-bottom:6px;}
+.flights-section p{color:var(--muted);font-size:13px;margin-bottom:20px;}
+.ft-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px 20px;margin-bottom:10px;display:flex;align-items:center;gap:18px;transition:border-color .2s;}
+.ft-card:hover{border-color:#93c5fd;}
+.ft-airline{font-weight:700;font-size:13px;min-width:80px;}
+.ft-num{font-size:11px;color:var(--muted);margin-top:2px;}
+.ft-route{flex:1;font-size:14px;color:var(--ink);font-weight:500;}
+.ft-arr{color:var(--blue);}
+.ft-times{font-size:12px;color:var(--muted);}
+.ft-price{font-weight:700;font-size:17px;color:var(--blue);min-width:80px;text-align:right;}
+.ft-book{background:var(--blue);color:#fff;text-decoration:none;padding:8px 18px;border-radius:8px;font-size:12px;font-weight:700;white-space:nowrap;}
+.ft-book:hover{background:var(--blue-dk);color:#fff;}
+
+@media(max-width:640px){
+  .home-hero h1{font-size:22px;}
+  .hero-btns{flex-direction:column;align-items:center;}
+  .hero-btn-white,.hero-btn-outline{width:100%;max-width:280px;}
+  .quick-form{grid-template-columns:1fr!important;gap:10px;}
+  .quick-card-wrap{margin:-26px auto 20px;padding:0 12px;}
+  .quick-card{padding:18px 14px;}
+  .features-section{padding:40px 14px 20px;}
+  .features-grid{grid-template-columns:1fr!important;}
+  .flights-section{padding:10px 14px 40px;}
+  .ft-card{flex-wrap:wrap;gap:10px;}
+  .ft-route{width:100%;}
+  .sgrid{grid-template-columns:1fr 1fr!important;}
+}

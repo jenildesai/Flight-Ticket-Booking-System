@@ -1,0 +1,17 @@
+.login-hero{background:var(--hero-grad);padding:50px 20px 80px;text-align:center;color:#fff;}
+.login-hero h1{font-size:30px;font-weight:700;margin-bottom:6px;}
+.login-hero p{font-size:14px;opacity:.8;}
+.login-card-wrap{max-width:460px;margin:-44px auto 40px;padding:0 20px;position:relative;z-index:10;}
+.login-card{background:#fff;border-radius:20px;padding:32px 28px;box-shadow:0 8px 40px rgba(0,0,0,.12);}
+.login-card h2{font-size:20px;font-weight:700;margin-bottom:4px;}
+.login-card p.sub{font-size:13px;color:var(--muted);margin-bottom:22px;}
+.login-link{text-align:center;margin-top:16px;font-size:13px;color:var(--muted);}
+.login-link a{color:var(--blue);font-weight:600;text-decoration:none;}
+
+@media(max-width:640px){
+  .login-hero{padding:32px 14px 60px;}
+  .login-hero h1{font-size:22px;}
+  .login-card-wrap{padding:0 12px;}
+  .login-card{padding:20px 16px;border-radius:14px;}
+  .g-grid2{grid-template-columns:1fr!important;}
+}

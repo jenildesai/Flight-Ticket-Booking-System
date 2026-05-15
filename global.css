@@ -1,0 +1,221 @@
+/* ══════════════════════════════════════
+   global.css — Udaan Air Airline
+   Include in ALL pages
+══════════════════════════════════════ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+
+:root{
+  --blue:    #2563eb;
+  --blue-dk: #1d4ed8;
+  --blue-lt: #eff6ff;
+  --ink:     #111827;
+  --muted:   #6b7280;
+  --subtle:  #9ca3af;
+  --border:  #e5e7eb;
+  --bg:      #f0f4f8;
+  --white:   #ffffff;
+  --green:   #16a34a;
+  --red:     #dc2626;
+  --shadow:  0 2px 8px rgba(0,0,0,.08), 0 8px 24px rgba(0,0,0,.06);
+  --hero-grad: linear-gradient(135deg, #1e3a8a 0%, #2563eb 50%, #0ea5e9 100%);
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  min-height:100vh;
+}
+
+/* ── NAV ── */
+.g-nav{
+  background:#fff;
+  border-bottom:1px solid var(--border);
+  padding:0 32px;
+  height:58px;
+  display:flex;align-items:center;justify-content:space-between;
+  position:sticky;top:0;z-index:200;
+}
+.g-nav-logo{
+  font-size:20px;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;gap:6px;
+  text-decoration:none;
+}
+.g-nav-links{display:flex;gap:26px;list-style:none;}
+.g-nav-links a{
+  color:var(--muted);font-size:13.5px;font-weight:500;
+  text-decoration:none;padding:4px 0;
+  border-bottom:2px solid transparent;transition:all .2s;
+}
+.g-nav-links a:hover{ color:var(--ink);border-bottom-color:var(--blue); }
+.g-nav-links a.active{ color:var(--blue);border-bottom-color:var(--blue); }
+.g-nav-right{display:flex;align-items:center;gap:12px;}
+.g-nav-user{color:var(--muted);font-size:13px;font-weight:500;}
+.g-nav-btn{
+  background:var(--blue);color:#fff;border:none;
+  padding:8px 20px;border-radius:8px;
+  font-size:13px;font-weight:600;font-family:'Poppins';
+  transition:background .2s;
+}
+.g-nav-btn:hover{background:var(--blue-dk);}
+.g-nav-btn.outline{
+  background:transparent;color:var(--blue);
+  border:1.5px solid var(--blue);
+}
+.g-nav-btn.outline:hover{background:var(--blue-lt);}
+
+/* ── HERO BANNER ── */
+.g-hero{
+  background:var(--hero-grad);
+  padding:52px 20px 72px;
+  text-align:center;color:#fff;
+}
+.g-hero h1{font-size:34px;font-weight:700;margin-bottom:8px;letter-spacing:-.5px;}
+.g-hero p{font-size:15px;opacity:.85;}
+
+/* ── CARD ── */
+.g-card{
+  background:#fff;border:1px solid var(--border);
+  border-radius:16px;padding:28px;
+  box-shadow:var(--shadow);
+}
+.g-card-title{
+  font-size:17px;font-weight:700;color:var(--ink);
+  margin-bottom:20px;display:flex;align-items:center;gap:8px;
+}
+
+/* ── FORM FIELDS ── */
+.g-field{margin-bottom:15px;}
+.g-field label{
+  display:block;font-size:11px;font-weight:700;
+  letter-spacing:.7px;text-transform:uppercase;
+  color:var(--muted);margin-bottom:6px;
+}
+.g-field input,.g-field select,.g-field textarea{
+  width:100%;background:var(--bg);
+  border:1.5px solid var(--border);border-radius:10px;
+  padding:12px 14px;font-size:14px;font-family:'Poppins';
+  color:var(--ink);transition:border .2s,background .2s;
+  appearance:none;
+}
+.g-field input:focus,.g-field select:focus,.g-field textarea:focus{
+  outline:none;border-color:var(--blue);background:var(--blue-lt);
+}
+.g-grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.g-grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;}
+
+/* ── BUTTONS ── */
+.g-btn{
+  display:inline-block;padding:12px 24px;
+  border:none;border-radius:10px;
+  font-size:14px;font-weight:600;font-family:'Poppins';
+  transition:all .2s;text-decoration:none;text-align:center;
+}
+.g-btn-primary{
+  background:var(--blue);color:#fff;
+  box-shadow:0 4px 14px rgba(37,99,235,.3);
+}
+.g-btn-primary:hover{background:var(--blue-dk);transform:translateY(-1px);}
+.g-btn-full{width:100%;display:block;}
+.g-btn-lg{padding:14px 28px;font-size:15px;}
+.g-btn-outline{
+  background:#fff;color:var(--muted);
+  border:1.5px solid var(--border);
+}
+.g-btn-outline:hover{border-color:var(--blue);color:var(--blue);}
+.g-btn-danger{background:transparent;color:var(--red);border:1.5px solid var(--border);}
+.g-btn-danger:hover{border-color:var(--red);}
+
+/* ── PAGE WRAPPER ── */
+.g-wrap{max-width:780px;margin:0 auto;padding:0 20px 60px;}
+.g-wrap-wide{max-width:960px;margin:0 auto;padding:0 20px 60px;}
+
+/* ── HERO CARD (floated below hero) ── */
+.g-hero-card-wrap{
+  max-width:700px;margin:-40px auto 36px;
+  padding:0 20px;position:relative;z-index:10;
+}
+
+/* ── MESSAGES ── */
+.g-error{background:#fef2f2;border:1px solid #fca5a5;color:var(--red);padding:12px 16px;border-radius:10px;margin-bottom:16px;font-size:14px;}
+.g-success{background:#f0fdf4;border:1px solid #86efac;color:var(--green);padding:12px 16px;border-radius:10px;margin-bottom:16px;font-size:14px;}
+
+/* ── TABLE ── */
+.g-table{width:100%;border-collapse:collapse;margin-top:16px;}
+.g-table th{background:var(--blue);color:#fff;padding:11px 14px;text-align:left;font-size:13px;font-weight:600;}
+.g-table td{padding:11px 14px;font-size:13px;border-bottom:1px solid var(--border);}
+.g-table tr:hover td{background:var(--blue-lt);}
+.g-table a.edit{color:var(--blue);font-weight:600;text-decoration:none;}
+.g-table a.del{color:var(--red);font-weight:600;text-decoration:none;}
+
+/* ── DIVIDER ── */
+.g-divider{height:1px;background:var(--border);margin:20px 0;}
+
+/* ── BADGE ── */
+.g-badge{padding:3px 10px;border-radius:20px;font-size:11px;font-weight:700;}
+.g-badge-blue{background:var(--blue-lt);color:var(--blue);}
+.g-badge-green{background:#f0fdf4;color:var(--green);}
+.g-badge-red{background:#fef2f2;color:var(--red);}
+
+/* ══════════════════════════════════════
+   RESPONSIVE — Mobile & Tablet
+══════════════════════════════════════ */
+
+/* Tablet (max 900px) */
+@media (max-width: 900px) {
+  .g-grid2 { grid-template-columns: 1fr; }
+  .g-grid3 { grid-template-columns: 1fr 1fr; }
+  .g-wrap, .g-wrap-wide { padding: 0 14px 40px; }
+  .g-hero h1 { font-size: 24px; }
+  .g-hero p  { font-size: 13px; }
+  .g-hero-card-wrap { margin: -30px auto 24px; padding: 0 14px; }
+  .g-nav { padding: 0 16px; }
+  .g-nav-links { gap: 14px; }
+  .g-nav-links a { font-size: 12px; }
+}
+
+/* Mobile (max 640px) */
+@media (max-width: 640px) {
+
+  /* NAV */
+  .g-nav { padding: 0 12px; height: auto; flex-wrap: wrap; gap: 0; }
+  .g-nav-logo { font-size: 17px; padding: 10px 0; }
+  .g-nav-links {
+    order: 3; width: 100%;
+    overflow-x: auto; gap: 0;
+    border-top: 1px solid var(--border);
+    padding: 6px 0 8px;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+  }
+  .g-nav-links a {
+    font-size: 11.5px; padding: 4px 10px;
+    white-space: nowrap; border-bottom: none;
+  }
+  .g-nav-right { padding: 8px 0; }
+  .g-nav-btn   { padding: 6px 14px; font-size: 12px; }
+  .g-nav-user  { font-size: 11px; }
+
+  /* HERO */
+  .g-hero { padding: 32px 16px 55px; }
+  .g-hero h1 { font-size: 20px; margin-bottom: 6px; }
+  .g-hero p  { font-size: 12px; }
+  .g-hero-card-wrap { margin: -28px auto 20px; padding: 0 12px; }
+
+  /* CARD */
+  .g-card { padding: 18px 14px; border-radius: 12px; }
+
+  /* GRIDS */
+  .g-grid2, .g-grid3 { grid-template-columns: 1fr; gap: 10px; }
+
+  /* TABLE — scroll horizontally */
+  .g-table, .tw table { font-size: 11px; }
+  .g-table th, .tw th { padding: 8px 10px; }
+  .g-table td, .tw td { padding: 8px 10px; }
+
+  /* BUTTONS */
+  .g-btn-lg { padding: 12px 20px; font-size: 14px; }
+  .g-btn    { padding: 10px 16px; font-size: 13px; }
+}
